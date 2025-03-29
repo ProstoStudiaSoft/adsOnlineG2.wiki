@@ -19,7 +19,7 @@
 
 ### **1. Клонирование репозитория**
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/IP-Kuzmi/adsOnlineG2.git
 cd REPOSITORY
 ```
 
